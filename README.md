@@ -588,8 +588,8 @@ di build: i file si caricano così come sono.
 >
 > 🎬 **Video tutorial con voce narrante**, sulle stesse schermate, da
 > guardare su YouTube:
-> [▶️ Installazione e primo modello](https://www.youtube.com/watch?v=IM0OO1sldV0) (7 min)
-> e [▶️ GLB Optimizer](https://www.youtube.com/watch?v=Pnmm88MrWtw) (3 min e mezzo).
+> [▶️ Installazione e primo modello](https://www.youtube.com/watch?v=Pnmm88MrWtw) (7 min)
+> e [▶️ GLB Optimizer](https://www.youtube.com/watch?v=IM0OO1sldV0) (3 min e mezzo).
 > Gli stessi video sono anche in `docs/video/`
 > ([installazione](docs/video/3DCaveViewer-installazione.mp4),
 > [GLB Optimizer](docs/video/GLB-Optimizer.mp4)).
@@ -1370,7 +1370,7 @@ GLB Draco avviene a memoria costante e le mesh con decine di milioni di
 vertici vengono suddivise automaticamente prima della codifica Draco.
 Dettagli e limiti in `glb-optimizer/README.md`.
 
-> 🎬 **Video tutorial**: [▶️ GLB Optimizer su YouTube](https://www.youtube.com/watch?v=Pnmm88MrWtw)
+> 🎬 **Video tutorial**: [▶️ GLB Optimizer su YouTube](https://www.youtube.com/watch?v=IM0OO1sldV0)
 > (3 min e mezzo), dall'avvio con doppio clic al file pronto da caricare.
 > Guida illustrata in PDF: [Guida-GLB-Optimizer.pdf](docs/Guida-GLB-Optimizer.pdf).
 
