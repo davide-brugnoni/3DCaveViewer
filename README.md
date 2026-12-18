@@ -586,9 +586,13 @@ di build: i file si caricano così come sono.
 > [Installazione su server web con FileZilla](docs/Guida-installazione-3DCaveViewer.pdf)
 > e [GLB Optimizer – preparare i modelli 3D](docs/Guida-GLB-Optimizer.pdf).
 >
-> 🎬 **Video tutorial con voce narrante**, sulle stesse schermate:
-> [Installazione e primo modello](docs/video/3DCaveViewer-installazione.mp4) (7 min)
-> e [GLB Optimizer](docs/video/GLB-Optimizer.mp4) (3 min e mezzo).
+> 🎬 **Video tutorial con voce narrante**, sulle stesse schermate, da
+> guardare su YouTube:
+> [▶️ Installazione e primo modello](https://www.youtube.com/watch?v=IM0OO1sldV0) (7 min)
+> e [▶️ GLB Optimizer](https://www.youtube.com/watch?v=Pnmm88MrWtw) (3 min e mezzo).
+> Gli stessi video sono anche in `docs/video/`
+> ([installazione](docs/video/3DCaveViewer-installazione.mp4),
+> [GLB Optimizer](docs/video/GLB-Optimizer.mp4)).
 > La cartella `docs/` non serve al sito: puoi non caricarla sul server.
 
 1️⃣ **Scarica il programma**
@@ -1365,6 +1369,10 @@ Node.js ≥ 22): la conversione OBJ usa un parser streaming, la lettura dei
 GLB Draco avviene a memoria costante e le mesh con decine di milioni di
 vertici vengono suddivise automaticamente prima della codifica Draco.
 Dettagli e limiti in `glb-optimizer/README.md`.
+
+> 🎬 **Video tutorial**: [▶️ GLB Optimizer su YouTube](https://www.youtube.com/watch?v=Pnmm88MrWtw)
+> (3 min e mezzo), dall'avvio con doppio clic al file pronto da caricare.
+> Guida illustrata in PDF: [Guida-GLB-Optimizer.pdf](docs/Guida-GLB-Optimizer.pdf).
 
 **Avvio con un doppio clic** (consigliato, nessuna conoscenza tecnica
 richiesta): nella cartella `glb-optimizer/` apri il file del tuo sistema.
