@@ -22,7 +22,7 @@ if (!defined('CONFIG_LOADED')) {
 
 // Versione dell'applicazione (Semantic Versioning, vedi CHANGELOG.md).
 // Va aggiornata a ogni release insieme al tag git corrispondente.
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.3.1';
 
 /**
  * Configurazione dell'applicazione
