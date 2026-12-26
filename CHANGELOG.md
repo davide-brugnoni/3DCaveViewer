@@ -7,6 +7,11 @@ Tutte le modifiche rilevanti di 3DCaveViewer. Il formato segue
 
 ## [Non rilasciato]
 
+### Modificato
+- Installazione guidata: il testo del copyright nel footer è libero (per
+  esempio il nome del proprio gruppo) e si imposta subito sotto l'email di
+  contatto. Il badge «Powered by 3DCaveViewer» resta sempre visibile.
+
 ### Corretto
 - iPhone, app installata sulla schermata Home: la homepage, `status.php`,
   il pannello e il wizard non finiscono più sotto il notch/Dynamic Island

@@ -428,8 +428,9 @@
       "appDescriptionHint": "Se usa en las metaetiquetas y al compartir.",
       "logo": "Logotipo",
       "logoHint": "PNG, JPEG o WebP. Se guarda como custom/logo.png y los iconos de la PWA se generan a partir de él.",
-      "gplNotice": "Licencia GPL v3: la mención al autor original y la insignia «Powered by 3DCaveViewer» del pie de página deben seguir visibles. El campo de abajo se puede editar, pero debe seguir citando a Davide Brugnoni.",
+      "gplNotice": "Licencia GPL v3: la insignia «Powered by 3DCaveViewer» del pie de página, que enlaza con el proyecto original, permanece siempre visible.",
       "copyright": "Texto del copyright",
+      "copyrightHint": "Aparece en el pie de página después del símbolo ©: con un correo de contacto se convierte en el enlace para escribirte. Puedes poner el nombre de tu grupo.",
       "textsWarning": "Atención: un texto escrito aquí prevalece sobre las traducciones y se muestra en todos los idiomas. Si dejas los campos vacíos, cada idioma usa su traducción.",
       "pageTitle": "Título de la página de inicio",
       "pageSubtitle": "Subtítulo de la página de inicio",
@@ -527,7 +528,6 @@
     },
     "error": {
       "csrf": "Solicitud rechazada: parece proceder de otro sitio. Vuelve a intentarlo desde el asistente.",
-      "copyright": "El texto del copyright debe seguir citando al autor original (licencia GPL v3): se ha mantenido el predeterminado.",
       "boundsDropped": "Los límites de desplazamiento escritos en custom/settings.ini no contenían el nuevo centro: se han desactivado y el mapa queda libre.",
       "minZoom": "El zoom mínimo era más cerrado que el inicial: se ha mantenido el predeterminado.",
       "mapCenter": "Las coordenadas del centro del mapa no eran válidas: se ha mantenido el centro predeterminado.",
@@ -548,7 +548,6 @@
       "adminMissing": "Para crear el administrador hacen falta el nombre de usuario y la contrase\u00f1a (o deja vac\u00edo todo el paso).",
       "url": "Dirección no válida: debe empezar por http:// o https://",
       "email": "Dirección de correo no válida.",
-      "copyright": "El texto debe seguir citando a {author} (licencia GPL v3).",
       "range": "Valor fuera del intervalo permitido ({min}–{max}).",
       "number": "Hace falta un número.",
       "minZoom": "El zoom mínimo no puede ser más cerrado que el inicial ni que el de la cavidad."

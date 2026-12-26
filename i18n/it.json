@@ -428,8 +428,9 @@
       "appDescriptionHint": "Usata nei meta tag e nelle condivisioni.",
       "logo": "Logo",
       "logoHint": "PNG, JPEG o WebP. Viene salvato come custom/logo.png e le icone della PWA vengono generate da qui.",
-      "gplNotice": "Licenza GPL v3: la citazione dell'autore originale e il badge «Powered by 3DCaveViewer» nel footer devono restare visibili. Il campo qui sotto è modificabile, ma deve continuare a citare Davide Brugnoni.",
+      "gplNotice": "Licenza GPL v3: il badge «Powered by 3DCaveViewer» nel footer, che rimanda al progetto originale, resta sempre visibile.",
       "copyright": "Testo del copyright",
+      "copyrightHint": "Compare nel footer dopo il simbolo ©: con un'email di contatto diventa il link per scriverti. Puoi metterci il nome del tuo gruppo.",
       "textsWarning": "Attenzione: un testo scritto qui vince sulle traduzioni e viene mostrato in tutte le lingue. Lasciando i campi vuoti, ogni lingua usa la sua traduzione.",
       "pageTitle": "Titolo della homepage",
       "pageSubtitle": "Sottotitolo della homepage",
@@ -527,7 +528,6 @@
     },
     "error": {
       "csrf": "Richiesta rifiutata: sembra provenire da un altro sito. Riprova dal wizard.",
-      "copyright": "Il testo del copyright deve continuare a citare l'autore originale (licenza GPL v3): è stato mantenuto quello predefinito.",
       "boundsDropped": "I limiti di spostamento scritti in custom/settings.ini non contenevano il nuovo centro: sono stati disattivati e la mappa resta libera.",
       "minZoom": "Lo zoom minimo era più stretto di quello iniziale: è stato mantenuto quello predefinito.",
       "mapCenter": "Le coordinate del centro della mappa non erano valide: è stato mantenuto il centro predefinito.",
@@ -548,7 +548,6 @@
       "adminMissing": "Per creare l'amministratore servono sia il nome utente sia la password (oppure lascia vuoto tutto il passo).",
       "url": "Indirizzo non valido: deve iniziare con http:// o https://",
       "email": "Indirizzo email non valido.",
-      "copyright": "Il testo deve continuare a citare {author} (licenza GPL v3).",
       "range": "Valore fuori dall'intervallo consentito ({min}–{max}).",
       "number": "Serve un numero.",
       "minZoom": "Lo zoom minimo non può essere più stretto dello zoom iniziale o di quello sulla cavità."

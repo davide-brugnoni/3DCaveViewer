@@ -148,7 +148,7 @@ appShortName = "Grotte GSE"
 organizationName = "Gruppo Speleologico Esempio"
 organizationUrl = "https://www.tuogruppo.it/"
 contactEmail = "info@tuogruppo.it"
-copyrightHolder = "Davide Brugnoni – Personalizzato da Gruppo Speleologico Esempio"
+copyrightHolder = "Gruppo Speleologico Esempio"
 appDescription = "Esplora la mappa interattiva e i modelli 3D delle nostre grotte"
 ```
 
@@ -162,10 +162,10 @@ appDescription = "Esplora la mappa interattiva e i modelli 3D delle nostre grott
 | `copyrightHolder` | Testo del copyright nel footer (la "©" è aggiunta automaticamente) |
 | `appDescription` | Meta tag SEO, anteprime social |
 
-> ⚠️ `copyrightHolder` deve continuare a citare l'autore originale, Davide
-> Brugnoni: è un requisito della licenza GNU GPL v3 (vedi [🔒 Cosa non è
+> `copyrightHolder` è libero: puoi metterci solo il nome del tuo gruppo.
+> Il richiamo al progetto originale resta nel badge *Powered by
+> 3DCaveViewer*, sempre visibile (vedi [🔒 Cosa non è
 > personalizzabile](#-cosa-non-è-personalizzabile) più sotto).
-> L'installazione guidata rifiuta un testo che non lo nomina.
 
 ---
 
@@ -615,10 +615,9 @@ perché un aggiornamento non mostri l'installazione guidata.
 ## 🔒 Cosa non è personalizzabile
 
 Per rispetto della licenza **GNU GPL v3** con cui il progetto è
-distribuito, due elementi restano fissi indipendentemente dai file di
+distribuito, un elemento resta fisso indipendentemente dai file di
 configurazione:
 
-- la citazione dell'autore originale, **Davide Brugnoni**, nel footer;
 - il badge **"Powered by 3DCaveViewer"** nel footer, che rimanda al
   progetto upstream.
 

@@ -428,8 +428,9 @@
       "appDescriptionHint": "Used in meta tags and when sharing.",
       "logo": "Logo",
       "logoHint": "PNG, JPEG or WebP. It is saved as custom/logo.png and the PWA icons are generated from it.",
-      "gplNotice": "GPL v3 licence: the credit to the original author and the “Powered by 3DCaveViewer” footer badge must stay visible. The field below can be edited, but it must keep crediting Davide Brugnoni.",
+      "gplNotice": "GPL v3 licence: the “Powered by 3DCaveViewer” footer badge, which links to the original project, always stays visible.",
       "copyright": "Copyright line",
+      "copyrightHint": "Shown in the footer after the © sign: with a contact email it becomes the link to write to you. You can put your group's name here.",
       "textsWarning": "Careful: text entered here overrides the translations and is shown in every language. Leave the fields empty and each language uses its own translation.",
       "pageTitle": "Homepage title",
       "pageSubtitle": "Homepage subtitle",
@@ -527,7 +528,6 @@
     },
     "error": {
       "csrf": "Request rejected: it looks like it came from another site. Please try again from the wizard.",
-      "copyright": "The copyright text must keep crediting the original author (GPL v3 licence): the default was kept.",
       "boundsDropped": "The panning bounds in custom/settings.ini did not contain the new centre: they were switched off and the map stays free.",
       "minZoom": "The minimum zoom was tighter than the initial one: the default was kept.",
       "mapCenter": "The map centre coordinates were not valid: the default centre was kept.",
@@ -548,7 +548,6 @@
       "adminMissing": "To create the administrator you need both the username and the password (or leave the whole step empty).",
       "url": "Invalid address: it must start with http:// or https://",
       "email": "Invalid email address.",
-      "copyright": "The text must keep crediting {author} (GPL v3 licence).",
       "range": "Value outside the allowed range ({min}–{max}).",
       "number": "A number is required.",
       "minZoom": "The minimum zoom cannot be tighter than the initial zoom or the cave zoom."

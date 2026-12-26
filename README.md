@@ -728,8 +728,7 @@ I valori inseriti vengono controllati due volte: mentre si compila il form
 sul server, che scarta quello che non torna e lascia la voce al suo default
 elencando a fine installazione cosa ha ignorato. I controlli comprendono
 anche le combinazioni: lo zoom minimo non può essere più stretto di quello
-iniziale, e il testo del copyright deve continuare a citare l'autore
-originale (licenza GPL v3).
+iniziale.
 
 Nel passo della mappa il centro si sceglie trascinandola oppure cercando un
 indirizzo (i luoghi arrivano da OpenStreetMap), e i tre livelli di zoom si
@@ -1269,9 +1268,8 @@ anche dall'installazione guidata), insieme al branding della sezione
 [branding]
 organizationName = "Gruppo Speleologico Esempio"
 organizationUrl = "https://www.esempio.it/"
-; Testo del copyright nel footer (la © è aggiunta dal template);
-; deve continuare a citare l'autore originale (GPL v3)
-copyrightHolder = "Davide Brugnoni – Gruppo Speleologico Esempio"
+; Testo del copyright nel footer (la © è aggiunta dal template)
+copyrightHolder = "Gruppo Speleologico Esempio"
 
 [texts]
 pageTitle = "Le grotte del nostro gruppo"
@@ -1308,9 +1306,8 @@ pageTitle[en] = "Our caves"
 > lingua attiva.
 
 > ℹ️ Nel footer resta sempre visibile un piccolo badge **Powered by
-> 3DCaveViewer** che rimanda a [3dcaveviewer.com](https://3dcaveviewer.com/),
-> insieme all'attribuzione all'autore originale richiesta dalla licenza
-> GNU GPL v3.
+> 3DCaveViewer** che rimanda a [3dcaveviewer.com](https://3dcaveviewer.com/)
+> (licenza GNU GPL v3).
 
 ---
 
@@ -1593,7 +1590,7 @@ sezione `[branding]` di `custom/settings.ini` (o, per i casi avanzati,
 `branding` in `custom/config.local.php`) — vedi [🛠️ Personalizzare con
 `custom/settings.ini`](#-personalizzare-con-customsettingsini).
 
-> ⚠️ **Nota**: L'autore originale (Davide Brugnoni) deve sempre essere citato nel footer dell'applicazione, come richiesto dalla licenza GPL v3.
+> ⚠️ **Nota**: Il badge "Powered by 3DCaveViewer" nel footer, che rimanda al progetto originale, deve restare sempre visibile (licenza GPL v3).
 
 ---
 

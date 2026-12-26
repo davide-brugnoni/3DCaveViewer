@@ -21,10 +21,9 @@
  *   cp custom/config.local.example.php custom/config.local.php
  *
  * ⚠️ IMPORTANTE - LICENZA E ATTRIBUZIONE:
- * Il blocco "originalAuthor" di config.php non è sovrascrivibile da qui:
- * l'autore originale (Davide Brugnoni) deve sempre restare citato nel
- * footer, come richiesto dalla licenza GNU GPL v3. Vale lo stesso per il
- * piccolo badge "Powered by 3DCaveViewer" mostrato nel footer.
+ * Il blocco "originalAuthor" di config.php non è sovrascrivibile da qui,
+ * e nemmeno il piccolo badge "Powered by 3DCaveViewer" mostrato nel footer,
+ * che rimanda al progetto originale (licenza GNU GPL v3).
  */
 
 declare(strict_types=1);
@@ -42,7 +41,7 @@ return [
         // 'contactEmail' => 'info@tuaorganizzazione.it',
         // Il testo del copyright nel footer (la "©" è aggiunta dal template).
         // Supporta i segnaposto {organization}, {app} e {year}.
-        // 'copyrightHolder' => 'Davide Brugnoni – Personalizzato da Tua Organizzazione',
+        // 'copyrightHolder' => 'Tua Organizzazione',
         // 'appDescription' => 'Descrizione della tua applicazione',
     ],
 

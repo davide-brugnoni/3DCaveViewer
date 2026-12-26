@@ -437,9 +437,7 @@ them out: `setupConfiguredBounds()` reads the ones already configured and
 which would otherwise leave the homepage bouncing against its own limits.
 
 Validation runs twice. `validateSetupValue()` checks each field against its
-declared type (including `copyright`, which enforces the GPL v3 requirement
-that the text keeps naming `originalAuthor.name`), and `collectSetupValues()`
-adds the cross-field rule a single field can't express: `minZoom` may not be
+declared type, and `collectSetupValues()` adds the cross-field rule a single field can't express: `minZoom` may not be
 tighter than `defaultZoom`/`flyToZoom`. Anything rejected is dropped, the
 voice falls back to its default and the done screen names it through
 `setupErrorNote()`. `js/setup.js` mirrors the same rules in the browser —
@@ -1083,8 +1081,8 @@ If adding tests in the future, consider:
 
 This project is licensed under **GNU GPL v3**. When forking or redistributing:
 - The `originalAuthor` block in both `config.php` and `js/config.php` **must not be removed or altered**
-- The footer attribution to Davide Brugnoni must remain visible in the UI
-- The "Powered by 3DCaveViewer" footer badge (`projectRibbon()` in `config.php`, rendered on `index.php`, `viewer.php` and `status.php`) links back to the upstream project and is **not** overridable from `custom/config.local.php`
+- The footer copyright text (`branding.copyrightHolder`) is free: a deployment may replace it with its own name, in the wizard or in `custom/settings.ini`
+- The "Powered by 3DCaveViewer" footer badge (`projectRibbon()` in `config.php`, rendered on `index.php`, `viewer.php` and `status.php`) must remain visible: it links back to the upstream project and is **not** overridable from `custom/config.local.php`
 - Derivative works must also be released under GPL v3
 
 The `originalAuthor` config keys exist specifically to enforce this — do not delete them.
