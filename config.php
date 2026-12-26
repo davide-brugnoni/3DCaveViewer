@@ -8,10 +8,9 @@
  *
  * ⚠️ IMPORTANTE - LICENZA E ATTRIBUZIONE:
  * Questo software è rilasciato sotto licenza GNU GPL v3.
- * L'autore originale (Davide Brugnoni) DEVE essere sempre citato nel footer
- * o in altra posizione visibile dell'applicazione, anche in caso di fork
- * o personalizzazione per altre organizzazioni.
- * Esempio: "Basato su 3D Cave Viewer di Davide Brugnoni"
+ * Il badge "Powered by 3DCaveViewer" DEVE restare sempre visibile nel footer,
+ * anche in caso di fork o personalizzazione per altre organizzazioni, e il
+ * blocco 'originalAuthor' (Davide Brugnoni) non va rimosso né alterato.
  */
 
 declare(strict_types=1);
@@ -23,7 +22,7 @@ if (!defined('CONFIG_LOADED')) {
 
 // Versione dell'applicazione (Semantic Versioning, vedi CHANGELOG.md).
 // Va aggiornata a ogni release insieme al tag git corrispondente.
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.3.1';
 
 /**
  * Configurazione dell'applicazione
@@ -34,7 +33,7 @@ $CONFIG = [
     // AUTORE ORIGINALE - NON MODIFICARE
     // ============================================================
     // ⚠️ Questa sezione NON deve essere modificata.
-    // L'autore originale deve sempre essere citato nel footer.
+    // Alimenta il badge "Powered by 3DCaveViewer", sempre visibile nel footer.
     'originalAuthor' => [
         'name' => 'Davide Brugnoni',
         'email' => 'davide.brugnoni@gmail.com',
@@ -48,7 +47,6 @@ $CONFIG = [
     // BRANDING - Informazioni sull'organizzazione
     // ============================================================
     // Puoi personalizzare questi valori per la tua organizzazione.
-    // NOTA: L'autore originale deve comunque essere citato nel footer.
     'branding' => [
         // Nome completo dell'applicazione
         'appName' => '3D Cave Viewer',
@@ -60,8 +58,8 @@ $CONFIG = [
         'organizationUrl' => 'https://www.3dcaveviewer.com/',
         // Email di contatto dell'organizzazione
         'contactEmail' => '',
-        // Testo copyright nel footer - DEVE includere l'autore originale
-        // Esempio per fork: "Davide Brugnoni | Personalizzato da [Tua Organizzazione]"
+        // Testo copyright nel footer, liberamente personalizzabile: il
+        // richiamo al progetto originale è nel badge projectRibbon()
         'copyrightHolder' => 'Davide Brugnoni – 3DCaveViewer',
         // Descrizione dell'app per meta tag e PWA
         'appDescription' => 'Esplora la mappa interattiva e visualizza i modelli 3D delle cavità rilevate',

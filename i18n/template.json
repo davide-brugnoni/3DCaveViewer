@@ -411,6 +411,7 @@
       "logoHint": "",
       "gplNotice": "",
       "copyright": "",
+      "copyrightHint": "",
       "textsWarning": "",
       "pageTitle": "",
       "pageSubtitle": "",
@@ -508,7 +509,6 @@
     },
     "error": {
       "csrf": "",
-      "copyright": "",
       "boundsDropped": "",
       "minZoom": "",
       "mapCenter": "",
@@ -529,7 +529,6 @@
       "adminMissing": "",
       "url": "",
       "email": "",
-      "copyright": "",
       "range": "",
       "number": "",
       "minZoom": ""

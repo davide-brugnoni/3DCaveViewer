@@ -9,7 +9,7 @@
 
 ### Visualizzatore Interattivo di Cavità Sotterranee
 
-[![Versione](https://img.shields.io/badge/versione-1.3.0-2ea44f)](CHANGELOG.md)
+[![Versione](https://img.shields.io/badge/versione-1.3.1-2ea44f)](CHANGELOG.md)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Three.js](https://img.shields.io/badge/Three.js-v0.160.0-000000?logo=three.js)](https://threejs.org/)
 [![PHP](https://img.shields.io/badge/PHP-7.4+-777BB4?logo=php&logoColor=white)](https://www.php.net/)
@@ -65,6 +65,14 @@
 > comunque l'accesso.
 
 ---
+
+## 🎉 Novità della versione 1.3.1
+
+- 🏷️ **Nome libero nel footer**: nell'installazione guidata il testo del
+  copyright si imposta sotto l'email di contatto e può essere il nome del
+  tuo gruppo.
+- 📱 **App installata su iPhone**: homepage, pannello e wizard non finiscono
+  più sotto il notch.
 
 ## 🎉 Novità della versione 1.3.0
 
@@ -604,7 +612,7 @@ di build: i file si caricano così come sono.
   clicca il pulsante verde **Code** → **Download ZIP**.
 
 Estrai lo ZIP sul tuo computer: ottieni una cartella (es.
-`3DCaveViewer-1.3.0` o `3DCaveViewer-main`) che contiene `index.php`, `viewer.php`, le cartelle
+`3DCaveViewer-1.3.1` o `3DCaveViewer-main`) che contiene `index.php`, `viewer.php`, le cartelle
 `css/`, `js/`, `lib/`, `custom/`, `modelli/` e così via.
 
 2️⃣ **Carica i file sul server via FTP**
@@ -614,7 +622,7 @@ Estrai lo ZIP sul tuo computer: ottieni una cartella (es.
   `htdocs/`), oppure una sua sottocartella se vuoi il viewer su un
   indirizzo tipo `https://tuodominio.it/grotte/`;
 - trascina lì **il contenuto** della cartella estratta (non la cartella
-  stessa, altrimenti il sito finisce in `…/3DCaveViewer-1.3.0/`);
+  stessa, altrimenti il sito finisce in `…/3DCaveViewer-1.3.1/`);
 - ⚠️ **tutto tranne la cartella `glb-optimizer/`**: è l'ottimizzatore dei
   modelli, si usa sul tuo computer e sul server non serve.
 
@@ -728,8 +736,7 @@ I valori inseriti vengono controllati due volte: mentre si compila il form
 sul server, che scarta quello che non torna e lascia la voce al suo default
 elencando a fine installazione cosa ha ignorato. I controlli comprendono
 anche le combinazioni: lo zoom minimo non può essere più stretto di quello
-iniziale, e il testo del copyright deve continuare a citare l'autore
-originale (licenza GPL v3).
+iniziale.
 
 Nel passo della mappa il centro si sceglie trascinandola oppure cercando un
 indirizzo (i luoghi arrivano da OpenStreetMap), e i tre livelli di zoom si
@@ -1269,9 +1276,8 @@ anche dall'installazione guidata), insieme al branding della sezione
 [branding]
 organizationName = "Gruppo Speleologico Esempio"
 organizationUrl = "https://www.esempio.it/"
-; Testo del copyright nel footer (la © è aggiunta dal template);
-; deve continuare a citare l'autore originale (GPL v3)
-copyrightHolder = "Davide Brugnoni – Gruppo Speleologico Esempio"
+; Testo del copyright nel footer (la © è aggiunta dal template)
+copyrightHolder = "Gruppo Speleologico Esempio"
 
 [texts]
 pageTitle = "Le grotte del nostro gruppo"
@@ -1308,9 +1314,8 @@ pageTitle[en] = "Our caves"
 > lingua attiva.
 
 > ℹ️ Nel footer resta sempre visibile un piccolo badge **Powered by
-> 3DCaveViewer** che rimanda a [3dcaveviewer.com](https://3dcaveviewer.com/),
-> insieme all'attribuzione all'autore originale richiesta dalla licenza
-> GNU GPL v3.
+> 3DCaveViewer** che rimanda a [3dcaveviewer.com](https://3dcaveviewer.com/)
+> (licenza GNU GPL v3).
 
 ---
 
@@ -1593,7 +1598,7 @@ sezione `[branding]` di `custom/settings.ini` (o, per i casi avanzati,
 `branding` in `custom/config.local.php`) — vedi [🛠️ Personalizzare con
 `custom/settings.ini`](#-personalizzare-con-customsettingsini).
 
-> ⚠️ **Nota**: L'autore originale (Davide Brugnoni) deve sempre essere citato nel footer dell'applicazione, come richiesto dalla licenza GPL v3.
+> ⚠️ **Nota**: Il badge "Powered by 3DCaveViewer" nel footer, che rimanda al progetto originale, deve restare sempre visibile (licenza GPL v3).
 
 ---
 

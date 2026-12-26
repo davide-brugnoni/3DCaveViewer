@@ -428,8 +428,9 @@
       "appDescriptionHint": "Utilisée dans les métadonnées et lors des partages.",
       "logo": "Logo",
       "logoHint": "PNG, JPEG ou WebP. Il est enregistré sous custom/logo.png et les icônes de la PWA en sont générées.",
-      "gplNotice": "Licence GPL v3 : la mention de l'auteur original et le badge « Powered by 3DCaveViewer » du pied de page doivent rester visibles. Le champ ci-dessous est modifiable, mais doit continuer à citer Davide Brugnoni.",
+      "gplNotice": "Licence GPL v3 : le badge « Powered by 3DCaveViewer » du pied de page, qui renvoie au projet original, reste toujours visible.",
       "copyright": "Texte du copyright",
+      "copyrightHint": "Affiché dans le pied de page après le symbole © : avec un e-mail de contact, il devient le lien pour vous écrire. Vous pouvez y mettre le nom de votre groupe.",
       "textsWarning": "Attention : un texte saisi ici l'emporte sur les traductions et s'affiche dans toutes les langues. En laissant les champs vides, chaque langue utilise sa traduction.",
       "pageTitle": "Titre de la page d'accueil",
       "pageSubtitle": "Sous-titre de la page d'accueil",
@@ -527,7 +528,6 @@
     },
     "error": {
       "csrf": "Requête refusée : elle semble provenir d'un autre site. Réessayez depuis l'assistant.",
-      "copyright": "Le texte du copyright doit continuer à citer l'auteur original (licence GPL v3) : la valeur par défaut a été conservée.",
       "boundsDropped": "Les limites de déplacement écrites dans custom/settings.ini ne contenaient pas le nouveau centre : elles ont été désactivées et la carte reste libre.",
       "minZoom": "Le zoom minimal était plus serré que le zoom initial : la valeur par défaut a été conservée.",
       "mapCenter": "Les coordonnées du centre de la carte n'étaient pas valides : le centre par défaut a été conservé.",
@@ -548,7 +548,6 @@
       "adminMissing": "Pour cr\u00e9er l'administrateur, il faut le nom d'utilisateur et le mot de passe (ou laissez toute l'\u00e9tape vide).",
       "url": "Adresse invalide : elle doit commencer par http:// ou https://",
       "email": "Adresse e-mail invalide.",
-      "copyright": "Le texte doit continuer à citer {author} (licence GPL v3).",
       "range": "Valeur hors de l'intervalle autorisé ({min}–{max}).",
       "number": "Un nombre est requis.",
       "minZoom": "Le zoom minimal ne peut pas être plus serré que le zoom initial ou celui sur la cavité."

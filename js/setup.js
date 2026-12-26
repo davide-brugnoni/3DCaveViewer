@@ -596,13 +596,6 @@
             }
         }
 
-        // Vincolo GPL v3 sul testo del copyright: deve continuare a citare
-        // l'autore originale, esattamente come fa validateSetupValue().
-        const mustContain = input.dataset.mustContain;
-        if (mustContain && value.toLowerCase().indexOf(mustContain.toLowerCase()) === -1) {
-            return (MSG.msgCopyright || '').replace('{author}', mustContain);
-        }
-
         return '';
     }
 

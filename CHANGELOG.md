@@ -5,7 +5,15 @@ Tutte le modifiche rilevanti di 3DCaveViewer. Il formato segue
 [Semantic Versioning](https://semver.org/lang/it/). La versione in uso è
 `APP_VERSION` in `config.php`, mostrata in fondo a `status.php`.
 
-## [Non rilasciato]
+## [1.3.1] — 2026-12-26 — nome libero nel footer
+
+Aggiornare dalla 1.3.0 non richiede nulla: si sovrascrive il codice come
+sempre (preservando `modelli/` e `custom/`).
+
+### Modificato
+- Installazione guidata: il testo del copyright nel footer è libero (per
+  esempio il nome del proprio gruppo) e si imposta subito sotto l'email di
+  contatto. Il badge «Powered by 3DCaveViewer» resta sempre visibile.
 
 ### Corretto
 - iPhone, app installata sulla schermata Home: la homepage, `status.php`,

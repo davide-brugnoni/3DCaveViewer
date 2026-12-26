@@ -71,7 +71,7 @@ function setupFields(): array {
         'organizationName' => ['branding', 'organizationName',   'string',    'identity', []],
         'organizationUrl'  => ['branding', 'organizationUrl',    'url',       'identity', []],
         'contactEmail'     => ['branding', 'contactEmail',       'email',     'identity', []],
-        'copyrightHolder'  => ['branding', 'copyrightHolder',    'copyright', 'identity', []],
+        'copyrightHolder'  => ['branding', 'copyrightHolder',    'string',    'identity', []],
         'appDescription'   => ['branding', 'appDescription',     'string',    'identity', []],
 
         // Step "identità", blocco avanzato: i testi dell'interfaccia.
@@ -269,24 +269,6 @@ function validateSetupValue($raw, array $field): array {
                 return [false, null];
             }
             return $clean === '' ? [false, null] : [true, $clean];
-
-        case 'copyright':
-            // Licenza GPL v3: il testo del copyright resta modificabile, ma
-            // deve continuare a citare l'autore originale. Se non lo fa il
-            // valore viene scartato come qualunque altro dato non valido, e
-            // la voce torna al default del progetto.
-            $clean  = iniEscape($raw);
-            $author = (string) config('originalAuthor.name', '');
-            if ($clean === '') {
-                return [false, null];
-            }
-            $found  = function_exists('mb_stripos')
-                ? mb_stripos($clean, $author)
-                : stripos($clean, $author);
-            if ($author !== '' && $found === false) {
-                return [false, null];
-            }
-            return [true, $clean];
 
         case 'url':
             $clean = iniEscape($raw);

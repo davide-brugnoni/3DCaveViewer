@@ -179,7 +179,7 @@ function setupAdminErrorNote(string $code): string {
 
 /**
  * Spiegazione in chiaro di un valore scartato dalla validazione.
- * I casi che hanno una regola non ovvia (vincolo GPL, coerenza fra i valori
+ * I casi che hanno una regola non ovvia (coerenza fra i valori
  * della mappa, logo rifiutato) meritano una frase invece del solo nome del
  * campo; per tutti gli altri resta l'elenco dei nomi.
  *
@@ -189,9 +189,6 @@ function setupAdminErrorNote(string $code): string {
  */
 function setupErrorNote(string $name, string $detail): string {
     switch ($name) {
-        case 'copyrightHolder':
-            return setupText('error.copyright', 'Il testo del copyright deve continuare a citare l\'autore originale (licenza GPL v3): è stato mantenuto quello predefinito.');
-
         case 'bounds':
             return setupText('error.boundsDropped', 'I limiti di spostamento scritti in custom/settings.ini non contenevano il nuovo centro: sono stati disattivati e la mappa resta libera.');
 
@@ -489,7 +486,6 @@ function setupColor(string $name, string $label, string $cssVar): void {
             $validationMessages = [
                 'url'            => setupText('invalid.url', 'Indirizzo non valido: deve iniziare con http:// o https://'),
                 'email'          => setupText('invalid.email', 'Indirizzo email non valido.'),
-                'copyright'      => setupText('invalid.copyright', 'Il testo deve continuare a citare {author} (licenza GPL v3).'),
                 'range'          => setupText('invalid.range', 'Valore fuori dall\'intervallo consentito ({min}–{max}).'),
                 'number'         => setupText('invalid.number', 'Serve un numero.'),
                 'minZoom'        => setupText('invalid.minZoom', 'Lo zoom minimo non può essere più stretto dello zoom iniziale o di quello sulla cavità.'),
@@ -498,7 +494,6 @@ function setupColor(string $name, string $label, string $cssVar): void {
                 'adminMismatch'  => setupText('invalid.adminMismatch', 'Le due password non coincidono.'),
                 'adminMissing'   => setupText('invalid.adminMissing', 'Per creare l\'amministratore servono sia il nome utente sia la password (oppure lascia vuoto tutto il passo).'),
             ];
-            $originalAuthorName = (string) config('originalAuthor.name', '');
             ?>
             <form method="post" action="setup.php" enctype="multipart/form-data" id="setup-form" novalidate
                   <?php foreach ($validationMessages as $msgKey => $msgText) : ?>
@@ -548,6 +543,7 @@ function setupColor(string $name, string $label, string $cssVar): void {
                         setupInput('organizationName', setupText('identity.organizationName', 'Nome del gruppo'), setupText('identity.organizationNameHint', 'Compare nel footer, nel titolo delle pagine e nelle anteprime social.'), 'text', ['maxlength' => 120]);
                         setupInput('organizationUrl', setupText('identity.organizationUrl', 'Sito del gruppo'), setupText('identity.organizationUrlHint', 'Il logo in alto a sinistra punterà qui.'), 'url', ['placeholder' => 'https://']);
                         setupInput('contactEmail', setupText('identity.contactEmail', 'Email di contatto'), '', 'email');
+                        setupInput('copyrightHolder', setupText('identity.copyright', 'Testo del copyright'), setupText('identity.copyrightHint', 'Compare nel footer dopo il simbolo ©: con un\'email di contatto diventa il link per scriverti. Puoi metterci il nome del tuo gruppo.'), 'text', ['maxlength' => 160]);
                         setupInput('appName', setupText('identity.appName', 'Nome dell\'applicazione'), setupText('identity.appNameHint', 'Titolo delle pagine e nome della PWA.'), 'text', ['maxlength' => 120]);
                         setupInput('appShortName', setupText('identity.appShortName', 'Nome breve'), setupText('identity.appShortNameHint', 'Compare sotto l\'icona quando l\'app viene installata sul telefono.'), 'text', ['maxlength' => 30]);
                         setupInput('appDescription', setupText('identity.appDescription', 'Descrizione'), setupText('identity.appDescriptionHint', 'Usata nei meta tag e nelle condivisioni.'), 'text', ['maxlength' => 200]);
@@ -563,9 +559,8 @@ function setupColor(string $name, string $label, string $cssVar): void {
                         </p>
 
                         <div class="status-message info">
-                            <?= e(setupText('identity.gplNotice', 'Licenza GPL v3: la citazione dell\'autore originale e il badge "Powered by 3DCaveViewer" nel footer devono restare visibili. Il campo qui sotto è modificabile, ma deve continuare a citare Davide Brugnoni.')) ?>
+                            <?= e(setupText('identity.gplNotice', 'Licenza GPL v3: il badge "Powered by 3DCaveViewer" nel footer, che rimanda al progetto originale, resta sempre visibile.')) ?>
                         </div>
-                        <?php setupInput('copyrightHolder', setupText('identity.copyright', 'Testo del copyright'), '', 'text', ['maxlength' => 160, 'data-must-contain' => $originalAuthorName]); ?>
 
                         <details class="setup-advanced">
                             <summary><?= e(setupText('advanced', 'Opzioni avanzate')) ?></summary>
